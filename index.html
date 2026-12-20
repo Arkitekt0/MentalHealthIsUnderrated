@@ -6,7 +6,9 @@
   <meta name="description" content="Mental health and addiction recovery coaching offering free workshops and personalized quotes for private 1-on-1 lessons.">
   <!-- EDIT: Update the page title with the coach's business or personal name -->
   <title>Grounded Path Coaching | Mental Health &amp; Addiction Support</title>
-
+<link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600&amp;family=Lora:wght@500;600;700&amp;display=swap" rel="stylesheet">
   <style>
     /* =========================================================
        Light Green & Beige Theme Palette
@@ -27,8 +29,8 @@
       --text-muted: #4f5e50;
       --white: #ffffff;
 
-      --font-heading: Cambria, Georgia, "Times New Roman", serif;
-      --font-body: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+      --font-heading: "Lora", Georgia, serif;
+  --font-body: "Lexend", "Segoe UI", system-ui, sans-serif;
 
       --radius-sm: 8px;
       --radius-md: 14px;
@@ -386,6 +388,10 @@
       gap: 1.5rem;
     }
 
+    .two-col {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
     .three-col {
       grid-template-columns: repeat(3, 1fr);
     }
@@ -584,6 +590,7 @@
        ========================================================= */
     @media (max-width: 900px) {
       .hero-grid,
+      .two-col,
       .three-col,
       .contact-grid {
         grid-template-columns: 1fr;
@@ -644,7 +651,7 @@
       <!-- EDIT: Replace with the coach's name or practice name -->
       <a href="#top" class="brand">
         <span class="brand-mark" aria-hidden="true"></span>
-        <span>Mental Health Is Underrated</span>
+        <span>Grounded Path Coaching</span>
       </a>
 
       <button
@@ -679,7 +686,7 @@
           <p class="eyebrow">Mental Health &amp; Addiction Coaching</p>
           <h1>Compassionate guidance for lasting clarity, stability, and recovery.</h1>
           <p class="hero-lead">
-            Rebuild daily habits, strengthen emotional resilience, and move forward at a sustainable pace. Join a free  workshop or request a custom quote for private 1-on-1 coaching lessons.
+            Rebuild daily habits, strengthen emotional resilience, and move forward at a sustainable pace. Join a free community workshop or request a custom quote for private 1-on-1 coaching lessons.
           </p>
           <div class="button-group">
             <a href="#workshops" class="btn btn-primary">Explore Free Workshops</a>
@@ -690,13 +697,13 @@
         <aside class="hero-card" aria-label="Coaching highlights">
           <h2>How We Can Work Together</h2>
           <ul class="check-list">
-            <li><strong>Free  Workshops:</strong> Open, judgment-free sessions focused on practical coping and grounding skills.</li>
+            <li><strong>Free Group Workshops:</strong> Open, judgment-free sessions focused on practical coping, grounding, and trauma-informed skills.</li>
             <li><strong>Private 1-on-1 Lessons:</strong> Tailored coaching plans built around your schedule, goals, and recovery stage.</li>
             <li><strong>Custom Quotes:</strong> Individualized pricing based on the exact level of support you want.</li>
           </ul>
           <p class="hero-card-contact">
             Direct Email:
-            <a href="mailto:mentalhealthisunderated@gmail.com">mentalhealthisunderrated@gmail.com</a>
+            <a href="mailto:mentalhealthisunderrated@gmail.com">mentalhealthisunderrated@gmail.com</a>
           </p>
         </aside>
       </div>
@@ -750,7 +757,7 @@
           </p>
         </div>
 
-        <div class="card-grid three-col">
+        <div class="card-grid two-col">
           <!-- EDIT: Update workshop titles, lengths, or dates as needed -->
           <article class="workshop-card">
             <span class="badge">Free Workshop</span>
@@ -805,6 +812,25 @@
               class="btn btn-outline select-service"
               data-inquiry="Free Workshop Registration"
               data-topic="Healthy Boundaries &amp; Routine Building Workshop">
+              Reserve a Free Spot
+            </button>
+          </article>
+
+          <article class="workshop-card">
+            <span class="badge">Free Workshop</span>
+            <h3>Understanding Trauma &amp; Building Safety</h3>
+            <p>
+              Learn how past trauma influences everyday stress responses and practice gentle, trauma-informed grounding tools to strengthen emotional safety and resilience.
+            </p>
+            <ul class="meta-list">
+              <li><strong>Format:</strong> Live Online Session (60 mins)</li>
+              <li><strong>Cost:</strong> Free</li>
+            </ul>
+            <button
+              type="button"
+              class="btn btn-outline select-service"
+              data-inquiry="Free Workshop Registration"
+              data-topic="Understanding Trauma &amp; Building Safety Workshop">
               Reserve a Free Spot
             </button>
           </article>
@@ -900,7 +926,7 @@
           <div class="contact-box">
             <h3>Direct Email</h3>
             <p>
-              <a href="mailto:mentalhealthisunderated@gmail.com" class="email-link">mentalhealthisunderrated@gmail.com</a>
+              <a href="mailto:mentalhealthisunderrated@gmail.com" class="email-link">mentalhealthisunderrated@gmail.com</a>
             </p>
             <button type="button" class="btn btn-outline btn-small" id="copy-email-btn">
               Copy Email Address
@@ -939,7 +965,7 @@
 
           <div class="form-group">
             <label for="topic">Workshop or Lesson Focus</label>
-            <input type="text" id="topic" name="topic" placeholder="e.g., Weekly 1-on-1 Coaching or Stress Reset Workshop">
+            <input type="text" id="topic" name="topic" placeholder="e.g., Weekly 1-on-1 Coaching or Trauma Workshop">
           </div>
 
           <div class="form-group">
@@ -962,7 +988,7 @@
       <p class="footer-title">Grounded Path Coaching</p>
       <p>Mental Health &amp; Addiction Coaching | Free Workshops &amp; Private Lessons</p>
       <p>
-        Contact: <a href="mailto:mentalhealthisunderated@gmail.com">mentalhealthisunderrated@gmail.com</a>
+        Contact: <a href="mailto:mentalhealthisunderrated@gmail.com">mentalhealthisunderrated@gmail.com</a>
       </p>
 
       <div class="footer-crisis">
@@ -971,13 +997,13 @@
         </p>
       </div>
 
-      <p class="footer-copy">&copy; <span id="current-year">2026</span> Mental Health Is Underrated Coaching. All rights reserved.</p>
+      <p class="footer-copy">&copy; <span id="current-year">2026</span> Grounded Path Coaching. All rights reserved.</p>
     </div>
   </footer>
 
   <script>
     document.addEventListener("DOMContentLoaded", function () {
-      var COACH_EMAIL = "mentalhealthisunderated@gmail.com";
+      var COACH_EMAIL = "mentalhealthisunderrated@gmail.com";
 
       // Update copyright year automatically
       var yearEl = document.getElementById("current-year");
