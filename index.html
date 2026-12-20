@@ -1,0 +1,1109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mental health and addiction recovery coaching offering free workshops and personalized quotes for private 1-on-1 lessons.">
+  <!-- EDIT: Update the page title with the coach's business or personal name -->
+  <title>Grounded Path Coaching | Mental Health &amp; Addiction Support</title>
+
+  <style>
+    /* =========================================================
+       Light Green & Beige Theme Palette
+       ========================================================= */
+    :root {
+      --beige-bg: #f5efe4;
+      --beige-surface: #faf6ee;
+      --beige-deep: #e8decb;
+      --beige-border: #d6cab4;
+
+      --green-tint: #e3efe0;
+      --green-light: #c8dfc2;
+      --green-mid: #6e946c;
+      --green-dark: #3f6140;
+      --green-darker: #2b442d;
+
+      --text-main: #283529;
+      --text-muted: #4f5e50;
+      --white: #ffffff;
+
+      --font-heading: Cambria, Georgia, "Times New Roman", serif;
+      --font-body: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --shadow-soft: 0 8px 24px rgba(43, 68, 45, 0.08);
+      --max-width: 1120px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--text-main);
+      background-color: var(--beige-bg);
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: var(--font-heading);
+      color: var(--green-darker);
+      line-height: 1.25;
+      margin-top: 0;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 0.75rem;
+    }
+
+    h3 {
+      font-size: 1.28rem;
+      margin-bottom: 0.5rem;
+    }
+
+    p {
+      margin-top: 0;
+      margin-bottom: 1rem;
+      color: var(--text-muted);
+    }
+
+    a {
+      color: var(--green-dark);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    a:hover,
+    a:focus {
+      color: var(--green-darker);
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background-color: var(--green-darker);
+      color: var(--white);
+      padding: 0.75rem 1rem;
+      z-index: 1000;
+      text-decoration: none;
+    }
+
+    .skip-link:focus {
+      left: 1rem;
+      top: 1rem;
+      border-radius: var(--radius-sm);
+    }
+
+    .container {
+      width: 92%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+
+    /* =========================================================
+       Header & Navigation
+       ========================================================= */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: var(--beige-surface);
+      border-bottom: 2px solid var(--green-light);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 74px;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      text-decoration: none;
+      font-family: var(--font-heading);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--green-darker);
+    }
+
+    .brand-mark {
+      width: 18px;
+      height: 18px;
+      border-radius: 50% 0 50% 50%;
+      background-color: var(--green-mid);
+      border: 2px solid var(--green-dark);
+      display: inline-block;
+    }
+
+    .nav-list {
+      display: flex;
+      align-items: center;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      gap: 1.5rem;
+    }
+
+    .nav-list a {
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.96rem;
+      color: var(--text-main);
+    }
+
+    .nav-list a:hover,
+    .nav-list a:focus {
+      color: var(--green-dark);
+    }
+
+    .nav-list a.nav-cta {
+      background-color: var(--green-dark);
+      color: var(--white);
+      padding: 0.55rem 1.15rem;
+      border-radius: var(--radius-sm);
+    }
+
+    .nav-list a.nav-cta:hover,
+    .nav-list a.nav-cta:focus {
+      background-color: var(--green-darker);
+      color: var(--white);
+    }
+
+    .nav-toggle {
+      display: none;
+      background-color: var(--beige-bg);
+      border: 1px solid var(--beige-border);
+      border-radius: var(--radius-sm);
+      padding: 0.45rem 0.55rem;
+      cursor: pointer;
+    }
+
+    .nav-toggle-bar {
+      display: block;
+      width: 22px;
+      height: 2px;
+      background-color: var(--green-darker);
+      margin: 4px 0;
+    }
+
+    /* =========================================================
+       Buttons, Eyebrows & Badges
+       ========================================================= */
+    .button-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      margin-top: 1.5rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-body);
+      font-size: 0.98rem;
+      font-weight: 600;
+      text-decoration: none;
+      padding: 0.8rem 1.4rem;
+      border-radius: var(--radius-sm);
+      border: 2px solid transparent;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background-color: var(--green-dark);
+      color: var(--white);
+    }
+
+    .btn-primary:hover,
+    .btn-primary:focus {
+      background-color: var(--green-darker);
+      color: var(--white);
+    }
+
+    .btn-secondary {
+      background-color: var(--beige-surface);
+      color: var(--green-darker);
+      border-color: var(--green-dark);
+    }
+
+    .btn-secondary:hover,
+    .btn-secondary:focus {
+      background-color: var(--green-light);
+      color: var(--green-darker);
+    }
+
+    .btn-outline {
+      background-color: var(--beige-surface);
+      color: var(--green-darker);
+      border-color: var(--green-mid);
+    }
+
+    .btn-outline:hover,
+    .btn-outline:focus {
+      background-color: var(--green-dark);
+      border-color: var(--green-dark);
+      color: var(--white);
+    }
+
+    .btn-small {
+      padding: 0.45rem 0.95rem;
+      font-size: 0.88rem;
+    }
+
+    .btn-full {
+      width: 100%;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--green-dark);
+      margin-bottom: 0.6rem;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      background-color: var(--green-tint);
+      color: var(--green-darker);
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 0.85rem;
+    }
+
+    .badge-beige {
+      background-color: var(--beige-deep);
+    }
+
+    /* =========================================================
+       Hero Section
+       ========================================================= */
+    .hero {
+      background: linear-gradient(135deg, var(--green-tint) 0%, var(--beige-bg) 100%);
+      padding: 4.25rem 0;
+      border-bottom: 1px solid var(--beige-border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.95fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .hero-lead {
+      font-size: 1.08rem;
+      max-width: 58ch;
+      color: var(--text-main);
+    }
+
+    .hero-card {
+      background-color: var(--beige-surface);
+      border: 1px solid var(--beige-border);
+      border-top: 5px solid var(--green-mid);
+      border-radius: var(--radius-md);
+      padding: 2rem;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .hero-card h2 {
+      font-size: 1.38rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero-card-contact {
+      margin-top: 1.25rem;
+      margin-bottom: 0;
+      padding-top: 1rem;
+      border-top: 1px solid var(--beige-border);
+      font-size: 0.94rem;
+      word-break: break-word;
+    }
+
+    /* =========================================================
+       Content Sections & Cards
+       ========================================================= */
+    .section {
+      padding: 4.25rem 0;
+    }
+
+    .section-beige {
+      background-color: var(--beige-surface);
+    }
+
+    .section-green {
+      background-color: var(--green-tint);
+      border-top: 1px solid var(--green-light);
+      border-bottom: 1px solid var(--green-light);
+    }
+
+    .section-beige-deep {
+      background-color: var(--beige-deep);
+      border-top: 1px solid var(--beige-border);
+    }
+
+    .section-header {
+      max-width: 680px;
+      margin-bottom: 2.25rem;
+    }
+
+    .section-intro {
+      font-size: 1.04rem;
+    }
+
+    .card-grid {
+      display: grid;
+      gap: 1.5rem;
+    }
+
+    .three-col {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .info-card,
+    .workshop-card,
+    .lesson-card {
+      background-color: var(--white);
+      border: 1px solid var(--beige-border);
+      border-radius: var(--radius-md);
+      padding: 1.75rem;
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .workshop-card {
+      background-color: var(--beige-surface);
+    }
+
+    .workshop-card .btn,
+    .lesson-card .btn {
+      margin-top: auto;
+    }
+
+    .lesson-card.featured {
+      background-color: var(--green-tint);
+      border: 2px solid var(--green-mid);
+    }
+
+    .check-list,
+    .meta-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1.25rem 0;
+    }
+
+    .check-list li {
+      position: relative;
+      padding-left: 1.4rem;
+      margin-bottom: 0.7rem;
+      color: var(--text-muted);
+    }
+
+    .check-list li::before {
+      content: "\2713";
+      position: absolute;
+      left: 0;
+      color: var(--green-dark);
+      font-weight: 700;
+    }
+
+    .check-list.compact li {
+      margin-bottom: 0.45rem;
+      font-size: 0.95rem;
+    }
+
+    .meta-list li {
+      font-size: 0.94rem;
+      color: var(--text-main);
+      margin-bottom: 0.35rem;
+    }
+
+    /* =========================================================
+       Contact & Quote Request Form
+       ========================================================= */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.15fr;
+      gap: 2.5rem;
+      align-items: start;
+    }
+
+    .contact-box,
+    .scope-note {
+      background-color: var(--beige-surface);
+      border: 1px solid var(--beige-border);
+      border-radius: var(--radius-md);
+      padding: 1.4rem;
+      margin-top: 1.25rem;
+    }
+
+    .email-link {
+      font-weight: 700;
+      word-break: break-word;
+    }
+
+    .copy-status {
+      display: inline-block;
+      margin-left: 0.6rem;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--green-dark);
+    }
+
+    .contact-form {
+      background-color: var(--beige-surface);
+      border: 1px solid var(--beige-border);
+      border-radius: var(--radius-md);
+      padding: 2rem;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .form-group {
+      margin-bottom: 1.15rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 600;
+      font-size: 0.94rem;
+      margin-bottom: 0.4rem;
+      color: var(--text-main);
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      font-family: var(--font-body);
+      font-size: 1rem;
+      padding: 0.72rem 0.85rem;
+      color: var(--text-main);
+      background-color: var(--white);
+      border: 1px solid var(--beige-border);
+      border-radius: var(--radius-sm);
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--green-dark);
+      outline: 2px solid rgba(110, 148, 108, 0.3);
+    }
+
+    .form-feedback {
+      margin-top: 1rem;
+      margin-bottom: 0;
+      font-size: 0.93rem;
+      font-weight: 600;
+      color: var(--green-darker);
+    }
+
+    .form-feedback.error {
+      color: #8c2f2f;
+    }
+
+    /* =========================================================
+       Footer
+       ========================================================= */
+    .site-footer {
+      background-color: var(--green-darker);
+      color: var(--beige-bg);
+      padding: 3rem 0 2rem;
+    }
+
+    .site-footer p {
+      color: var(--beige-deep);
+      margin-bottom: 0.65rem;
+    }
+
+    .site-footer a {
+      color: var(--green-light);
+    }
+
+    .site-footer a:hover,
+    .site-footer a:focus {
+      color: var(--white);
+    }
+
+    .footer-title {
+      font-family: var(--font-heading);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--white);
+    }
+
+    .footer-crisis {
+      margin-top: 1.25rem;
+      padding: 1rem 1.2rem;
+      background-color: rgba(245, 239, 228, 0.08);
+      border-left: 4px solid var(--green-light);
+      border-radius: var(--radius-sm);
+      font-size: 0.92rem;
+    }
+
+    .footer-copy {
+      margin-top: 1.75rem;
+      padding-top: 1rem;
+      border-top: 1px solid rgba(245, 239, 228, 0.2);
+      font-size: 0.88rem;
+    }
+
+    /* =========================================================
+       Responsive Layout
+       ========================================================= */
+    @media (max-width: 900px) {
+      .hero-grid,
+      .three-col,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      h1 {
+        font-size: 2rem;
+      }
+
+      h2 {
+        font-size: 1.65rem;
+      }
+
+      .hero,
+      .section {
+        padding: 3.25rem 0;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .nav-toggle {
+        display: inline-block;
+      }
+
+      .site-nav {
+        display: none;
+        position: absolute;
+        top: 74px;
+        left: 0;
+        right: 0;
+        background-color: var(--beige-surface);
+        border-bottom: 1px solid var(--beige-border);
+        padding: 1rem 4%;
+      }
+
+      .site-nav.open {
+        display: block;
+      }
+
+      .nav-list {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+      }
+
+      .nav-list a.nav-cta {
+        display: inline-block;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- EDIT: Replace with the coach's name or practice name -->
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Mental Health is Underrated</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-controls="primary-nav"
+        aria-expanded="false"
+        aria-label="Toggle navigation menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#workshops">Free Workshops</a></li>
+          <li><a href="#private-lessons">Private Lessons</a></li>
+          <li><a href="#contact" class="nav-cta">Request a Quote</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- HERO SECTION -->
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Mental Health &amp; Addiction Coaching</p>
+          <h1>Compassionate guidance for lasting clarity, stability, and recovery.</h1>
+          <p class="hero-lead">
+            Rebuild daily habits, strengthen emotional resilience, and move forward at a sustainable pace. Join a free  workshop or request a custom quote for private 1-on-1 coaching lessons.
+          </p>
+          <div class="button-group">
+            <a href="#workshops" class="btn btn-primary">Explore Free Workshops</a>
+            <a href="#contact" class="btn btn-secondary">Request a Private Quote</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Coaching highlights">
+          <h2>How We Can Work Together</h2>
+          <ul class="check-list">
+            <li><strong>Free  Workshops:</strong> Open, judgment-free sessions focused on practical coping and grounding skills.</li>
+            <li><strong>Private 1-on-1 Lessons:</strong> Tailored coaching plans built around your schedule, goals, and recovery stage.</li>
+            <li><strong>Custom Quotes:</strong> Individualized pricing based on the exact level of support you want.</li>
+          </ul>
+          <p class="hero-card-contact">
+            Direct Email:
+            <a href="mailto:mentalhealthisunderated@gmail.com">mentalhealthisunderrated@gmail.com</a>
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section section-beige">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">A Grounded Approach</p>
+          <h2>Support built on honesty, structure, and respect.</h2>
+          <!-- EDIT: Personalize this paragraph with the coach's bio and experience -->
+          <p class="section-intro">
+            Navigating mental health challenges or addiction recovery does not have to happen in isolation. Coaching provides steady accountability, real-world coping strategies, and a supportive space to work through daily obstacles without shame.
+          </p>
+        </div>
+
+        <div class="card-grid three-col">
+          <article class="info-card">
+            <h3>Mental Health Coaching</h3>
+            <p>
+              Develop practical routines for stress regulation, overwhelm, emotional boundaries, and sustainable self-care in everyday life.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <h3>Addiction Recovery Support</h3>
+            <p>
+              Build actionable relapse-prevention habits, recognize triggers early, and establish supportive routines that protect your progress.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <h3>Step-by-Step Accountability</h3>
+            <p>
+              Turn long-term goals into realistic weekly milestones with clear check-ins, reflection prompts, and consistent encouragement.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FREE WORKSHOPS SECTION -->
+    <section id="workshops" class="section section-green">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Community Access</p>
+          <h2>Free Workshops</h2>
+          <p class="section-intro">
+            Everyone deserves access to supportive tools. These workshops are completely free to attend and welcome individuals at any stage of their mental health or recovery journey.
+          </p>
+        </div>
+
+        <div class="card-grid three-col">
+          <!-- EDIT: Update workshop titles, lengths, or dates as needed -->
+          <article class="workshop-card">
+            <span class="badge">Free Workshop</span>
+            <h3>Grounding &amp; Daily Stress Reset</h3>
+            <p>
+              Learn simple nervous-system grounding techniques and daily check-in habits to manage anxiety and mental fatigue.
+            </p>
+            <ul class="meta-list">
+              <li><strong>Format:</strong> Live Online Session (60 mins)</li>
+              <li><strong>Cost:</strong> Free</li>
+            </ul>
+            <button
+              type="button"
+              class="btn btn-outline select-service"
+              data-inquiry="Free Workshop Registration"
+              data-topic="Grounding &amp; Daily Stress Reset Workshop">
+              Reserve a Free Spot
+            </button>
+          </article>
+
+          <article class="workshop-card">
+            <span class="badge">Free Workshop</span>
+            <h3>Navigating Triggers &amp; Cravings</h3>
+            <p>
+              Explore practical frameworks for recognizing emotional and environmental triggers and building an immediate response plan.
+            </p>
+            <ul class="meta-list">
+              <li><strong>Format:</strong> Live Online Session (60 mins)</li>
+              <li><strong>Cost:</strong> Free</li>
+            </ul>
+            <button
+              type="button"
+              class="btn btn-outline select-service"
+              data-inquiry="Free Workshop Registration"
+              data-topic="Navigating Triggers &amp; Cravings Workshop">
+              Reserve a Free Spot
+            </button>
+          </article>
+
+          <article class="workshop-card">
+            <span class="badge">Free Workshop</span>
+            <h3>Healthy Boundaries &amp; Routine Building</h3>
+            <p>
+              Create clear personal boundaries and realistic weekly structures that support long-term emotional wellness and recovery.
+            </p>
+            <ul class="meta-list">
+              <li><strong>Format:</strong> Live Online Session (60 mins)</li>
+              <li><strong>Cost:</strong> Free</li>
+            </ul>
+            <button
+              type="button"
+              class="btn btn-outline select-service"
+              data-inquiry="Free Workshop Registration"
+              data-topic="Healthy Boundaries &amp; Routine Building Workshop">
+              Reserve a Free Spot
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRIVATE LESSONS & QUOTES SECTION -->
+    <section id="private-lessons" class="section section-beige">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Individualized 1-on-1 Support</p>
+          <h2>Private Coaching Lessons</h2>
+          <p class="section-intro">
+            Because every person's goals and schedule are different, private lessons are priced by custom quote. Choose the format that fits best and request a no-pressure estimate.
+          </p>
+        </div>
+
+        <div class="card-grid three-col">
+          <article class="lesson-card">
+            <span class="badge badge-beige">Custom Quote</span>
+            <h3>Single Strategy Lesson</h3>
+            <p>
+              A focused 1-on-1 session to work through a specific challenge, map out coping strategies, or build a short-term action plan.
+            </p>
+            <ul class="check-list compact">
+              <li>60-minute private lesson</li>
+              <li>Personalized written summary</li>
+              <li>Flexible scheduling</li>
+            </ul>
+            <button
+              type="button"
+              class="btn btn-primary select-service"
+              data-inquiry="Private Lesson Quote"
+              data-topic="Single Strategy Lesson">
+              Request a Quote
+            </button>
+          </article>
+
+          <article class="lesson-card featured">
+            <span class="badge">Most Flexible</span>
+            <h3>Weekly 1-on-1 Coaching</h3>
+            <p>
+              Consistent weekly lessons focused on mental health stability, addiction recovery habits, and ongoing personal accountability.
+            </p>
+            <ul class="check-list compact">
+              <li>Weekly private sessions</li>
+              <li>Custom goal &amp; habit tracking</li>
+              <li>Between-session reflection prompts</li>
+            </ul>
+            <button
+              type="button"
+              class="btn btn-primary select-service"
+              data-inquiry="Private Lesson Quote"
+              data-topic="Weekly 1-on-1 Coaching">
+              Request a Quote
+            </button>
+          </article>
+
+          <article class="lesson-card">
+            <span class="badge badge-beige">Custom Quote</span>
+            <h3>Family &amp; Support Plan</h3>
+            <p>
+              Guided private sessions tailored for individuals and loved ones learning healthier communication and supportive boundaries together.
+            </p>
+            <ul class="check-list compact">
+              <li>Customized session schedule</li>
+              <li>Communication &amp; boundary tools</li>
+              <li>Tailored pricing based on needs</li>
+            </ul>
+            <button
+              type="button"
+              class="btn btn-primary select-service"
+              data-inquiry="Private Lesson Quote"
+              data-topic="Family &amp; Support Plan">
+              Request a Quote
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & QUOTE REQUEST SECTION -->
+    <section id="contact" class="section section-beige-deep">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="eyebrow">Get In Touch</p>
+          <h2>Register for a Workshop or Request a Private Quote</h2>
+          <p>
+            Use the form to prepare an inquiry email or reach out directly at any time. Share whether you are interested in an upcoming free workshop or would like a quote for private lessons.
+          </p>
+
+          <div class="contact-box">
+            <h3>Direct Email</h3>
+            <p>
+              <a href="mailto:mentalhealthisunderated@gmail.com" class="email-link">mentalhealthisunderated@gmail.com</a>
+            </p>
+            <button type="button" class="btn btn-outline btn-small" id="copy-email-btn">
+              Copy Email Address
+            </button>
+            <span id="copy-status" class="copy-status" role="status" aria-live="polite"></span>
+          </div>
+
+          <div class="scope-note">
+            <h3>Please Note</h3>
+            <p>
+              Coaching provides education, accountability, and practical life strategies. It is not a substitute for licensed medical care, clinical psychotherapy, or emergency intervention.
+            </p>
+          </div>
+        </div>
+
+        <form id="inquiry-form" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="full-name">Your Name <span aria-hidden="true">*</span></label>
+            <input type="text" id="full-name" name="full-name" required autocomplete="name" placeholder="Enter your name">
+          </div>
+
+          <div class="form-group">
+            <label for="visitor-email">Your Email <span aria-hidden="true">*</span></label>
+            <input type="email" id="visitor-email" name="visitor-email" required autocomplete="email" placeholder="you@example.com">
+          </div>
+
+          <div class="form-group">
+            <label for="inquiry-type">How Can I Help? <span aria-hidden="true">*</span></label>
+            <select id="inquiry-type" name="inquiry-type" required>
+              <option value="Private Lesson Quote">Request a Quote for Private Lessons</option>
+              <option value="Free Workshop Registration">Sign Up for a Free Workshop</option>
+              <option value="Both Workshops and Private Lessons">Both Free Workshops &amp; Private Lessons</option>
+              <option value="General Question">General Question</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="topic">Workshop or Lesson Focus</label>
+            <input type="text" id="topic" name="topic" placeholder="e.g., Weekly 1-on-1 Coaching or Stress Reset Workshop">
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message &amp; Goals <span aria-hidden="true">*</span></label>
+            <textarea id="message" name="message" rows="5" required placeholder="Share what you are looking for, preferred days or times, or any questions."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Prepare Email Inquiry</button>
+
+          <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <!-- EDIT: Match brand name with header -->
+      <p class="footer-title">Grounded Path Coaching</p>
+      <p>Mental Health &amp; Addiction Coaching | Free Workshops &amp; Private Lessons</p>
+      <p>
+        Contact: <a href="mailto:mentalhealthisunderated@gmail.com">mentalhealthisunderrated@gmail.com</a>
+      </p>
+
+      <div class="footer-crisis">
+        <p>
+          <strong>Immediate Crisis Support (U.S.):</strong> If you or someone you know is in immediate distress, call or text <strong>988</strong> for the Suicide &amp; Crisis Lifeline, or call <strong>1-800-662-4357</strong> for the SAMHSA National Helpline (free, confidential, 24/7).
+        </p>
+      </div>
+
+      <p class="footer-copy">&copy; <span id="current-year">2026</span> Mental Health Is Underrated Coaching. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      var COACH_EMAIL = "mentalhealthisunderated@gmail.com";
+
+      // Update copyright year automatically
+      var yearEl = document.getElementById("current-year");
+      if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
+      }
+
+      // Mobile navigation toggle
+      var navToggle = document.getElementById("nav-toggle");
+      var primaryNav = document.getElementById("primary-nav");
+
+      if (navToggle && primaryNav) {
+        navToggle.addEventListener("click", function () {
+          var isOpen = primaryNav.classList.toggle("open");
+          navToggle.setAttribute("aria-expanded", String(isOpen));
+        });
+
+        var navLinks = primaryNav.querySelectorAll("a");
+        for (var i = 0; i < navLinks.length; i++) {
+          navLinks[i].addEventListener("click", function () {
+            primaryNav.classList.remove("open");
+            navToggle.setAttribute("aria-expanded", "false");
+          });
+        }
+      }
+
+      // Pre-fill contact form when clicking Workshop or Private Lesson buttons
+      var serviceButtons = document.querySelectorAll(".select-service");
+      var inquiryTypeField = document.getElementById("inquiry-type");
+      var topicField = document.getElementById("topic");
+      var contactSection = document.getElementById("contact");
+
+      for (var j = 0; j < serviceButtons.length; j++) {
+        serviceButtons[j].addEventListener("click", function () {
+          var inquiryType = this.getAttribute("data-inquiry");
+          var topic = this.getAttribute("data-topic");
+
+          if (inquiryTypeField && inquiryType) {
+            inquiryTypeField.value = inquiryType;
+          }
+
+          if (topicField && topic) {
+            topicField.value = topic;
+          }
+
+          if (contactSection) {
+            contactSection.scrollIntoView({ behavior: "smooth" });
+          }
+
+          var nameField = document.getElementById("full-name");
+          if (nameField) {
+            nameField.focus();
+          }
+        });
+      }
+
+      // One-click copy email helper
+      var copyBtn = document.getElementById("copy-email-btn");
+      var copyStatus = document.getElementById("copy-status");
+
+      if (copyBtn && copyStatus) {
+        copyBtn.addEventListener("click", function () {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(COACH_EMAIL).then(
+              function () {
+                copyStatus.textContent = "Copied to clipboard.";
+              },
+              function () {
+                copyStatus.textContent = "Email: " + COACH_EMAIL;
+              }
+            );
+          } else {
+            copyStatus.textContent = "Email: " + COACH_EMAIL;
+          }
+        });
+      }
+
+      // Static-friendly inquiry form handler using mailto
+      var form = document.getElementById("inquiry-form");
+      var feedback = document.getElementById("form-feedback");
+
+      if (form && feedback) {
+        form.addEventListener("submit", function (event) {
+          event.preventDefault();
+
+          var fullName = document.getElementById("full-name").value.trim();
+          var visitorEmail = document.getElementById("visitor-email").value.trim();
+          var inquiryType = document.getElementById("inquiry-type").value;
+          var topic = document.getElementById("topic").value.trim();
+          var message = document.getElementById("message").value.trim();
+
+          if (!fullName || !visitorEmail || !message) {
+            feedback.className = "form-feedback error";
+            feedback.textContent = "Please fill in your name, email address, and message before continuing.";
+            return;
+          }
+
+          var subject = inquiryType + (topic ? " - " + topic : "");
+          var bodyLines = [
+            "Name: " + fullName,
+            "Reply Email: " + visitorEmail,
+            "Inquiry Type: " + inquiryType,
+            "Focus / Workshop: " + (topic || "Not specified"),
+            "",
+            "Message:",
+            message
+          ];
+
+          var mailtoUrl =
+            "mailto:" +
+            COACH_EMAIL +
+            "?subject=" +
+            encodeURIComponent(subject) +
+            "&body=" +
+            encodeURIComponent(bodyLines.join("\n"));
+
+          feedback.className = "form-feedback";
+          feedback.textContent =
+            "Opening your email app addressed to " +
+            COACH_EMAIL +
+            ". If it does not open automatically, copy the email address on the left and send your message directly.";
+
+          window.location.href = mailtoUrl;
+        });
+      }
+    });
+  </script>
+</body>
+</html>
