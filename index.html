@@ -3,12 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Mental health and addiction recovery coaching offering free workshops and personalized quotes for private 1-on-1 lessons.">
+  <meta name="description" content="Mental health and addiction recovery coaching offering free 20-to-30-minute discovery calls, small online and local workshops, and structured 6-week, 8-week, and 90-day coaching packages.">
   <!-- EDIT: Update the page title with the coach's business or personal name -->
   <title>Grounded Path Coaching | Mental Health &amp; Addiction Support</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600&amp;family=Lora:wght@500;600;700&amp;display=swap" rel="stylesheet">
+
   <style>
     /* =========================================================
        Light Green & Beige Theme Palette
@@ -30,7 +32,7 @@
       --white: #ffffff;
 
       --font-heading: "Lora", Georgia, serif;
-  --font-body: "Lexend", "Segoe UI", system-ui, sans-serif;
+      --font-body: "Lexend", "Segoe UI", system-ui, sans-serif;
 
       --radius-sm: 8px;
       --radius-md: 14px;
@@ -166,13 +168,13 @@
       list-style: none;
       margin: 0;
       padding: 0;
-      gap: 1.5rem;
+      gap: 1.4rem;
     }
 
     .nav-list a {
       text-decoration: none;
-      font-weight: 600;
-      font-size: 0.96rem;
+      font-weight: 500;
+      font-size: 0.94rem;
       color: var(--text-main);
     }
 
@@ -226,7 +228,7 @@
       align-items: center;
       justify-content: center;
       font-family: var(--font-body);
-      font-size: 0.98rem;
+      font-size: 0.95rem;
       font-weight: 600;
       text-decoration: none;
       padding: 0.8rem 1.4rem;
@@ -282,8 +284,8 @@
 
     .eyebrow {
       display: inline-block;
-      font-size: 0.82rem;
-      font-weight: 700;
+      font-size: 0.8rem;
+      font-weight: 600;
       letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--green-dark);
@@ -292,8 +294,8 @@
 
     .badge {
       display: inline-block;
-      font-size: 0.78rem;
-      font-weight: 700;
+      font-size: 0.76rem;
+      font-weight: 600;
       letter-spacing: 0.04em;
       text-transform: uppercase;
       background-color: var(--green-tint);
@@ -324,7 +326,7 @@
     }
 
     .hero-lead {
-      font-size: 1.08rem;
+      font-size: 1.05rem;
       max-width: 58ch;
       color: var(--text-main);
     }
@@ -348,12 +350,12 @@
       margin-bottom: 0;
       padding-top: 1rem;
       border-top: 1px solid var(--beige-border);
-      font-size: 0.94rem;
+      font-size: 0.92rem;
       word-break: break-word;
     }
 
     /* =========================================================
-       Content Sections & Cards
+       Content Sections, Discovery Banner & Cards
        ========================================================= */
     .section {
       padding: 4.25rem 0;
@@ -375,12 +377,47 @@
     }
 
     .section-header {
-      max-width: 680px;
+      max-width: 700px;
       margin-bottom: 2.25rem;
     }
 
     .section-intro {
-      font-size: 1.04rem;
+      font-size: 1.02rem;
+    }
+
+    .discovery-banner {
+      background-color: var(--beige-surface);
+      border: 2px solid var(--green-mid);
+      border-radius: var(--radius-md);
+      padding: 2rem;
+      margin-bottom: 2.25rem;
+      box-shadow: var(--shadow-soft);
+      display: grid;
+      grid-template-columns: 1.35fr 0.65fr;
+      gap: 1.5rem;
+      align-items: center;
+    }
+
+    .discovery-banner h3 {
+      font-size: 1.45rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .discovery-banner p {
+      margin-bottom: 0;
+    }
+
+    .discovery-action {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.6rem;
+    }
+
+    .discovery-note {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin-bottom: 0;
     }
 
     .card-grid {
@@ -398,7 +435,7 @@
 
     .info-card,
     .workshop-card,
-    .lesson-card {
+    .package-card {
       background-color: var(--white);
       border: 1px solid var(--beige-border);
       border-radius: var(--radius-md);
@@ -413,13 +450,20 @@
     }
 
     .workshop-card .btn,
-    .lesson-card .btn {
+    .package-card .btn {
       margin-top: auto;
     }
 
-    .lesson-card.featured {
+    .package-card.featured {
       background-color: var(--green-tint);
       border: 2px solid var(--green-mid);
+    }
+
+    .package-duration {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--green-dark);
+      margin-bottom: 0.75rem;
     }
 
     .check-list,
@@ -446,11 +490,11 @@
 
     .check-list.compact li {
       margin-bottom: 0.45rem;
-      font-size: 0.95rem;
+      font-size: 0.93rem;
     }
 
     .meta-list li {
-      font-size: 0.94rem;
+      font-size: 0.92rem;
       color: var(--text-main);
       margin-bottom: 0.35rem;
     }
@@ -475,7 +519,7 @@
     }
 
     .email-link {
-      font-weight: 700;
+      font-weight: 600;
       word-break: break-word;
     }
 
@@ -502,7 +546,7 @@
     .form-group label {
       display: block;
       font-weight: 600;
-      font-size: 0.94rem;
+      font-size: 0.92rem;
       margin-bottom: 0.4rem;
       color: var(--text-main);
     }
@@ -512,7 +556,7 @@
     .form-group textarea {
       width: 100%;
       font-family: var(--font-body);
-      font-size: 1rem;
+      font-size: 0.98rem;
       padding: 0.72rem 0.85rem;
       color: var(--text-main);
       background-color: var(--white);
@@ -530,7 +574,7 @@
     .form-feedback {
       margin-top: 1rem;
       margin-bottom: 0;
-      font-size: 0.93rem;
+      font-size: 0.92rem;
       font-weight: 600;
       color: var(--green-darker);
     }
@@ -575,14 +619,14 @@
       background-color: rgba(245, 239, 228, 0.08);
       border-left: 4px solid var(--green-light);
       border-radius: var(--radius-sm);
-      font-size: 0.92rem;
+      font-size: 0.9rem;
     }
 
     .footer-copy {
       margin-top: 1.75rem;
       padding-top: 1rem;
       border-top: 1px solid rgba(245, 239, 228, 0.2);
-      font-size: 0.88rem;
+      font-size: 0.86rem;
     }
 
     /* =========================================================
@@ -592,7 +636,8 @@
       .hero-grid,
       .two-col,
       .three-col,
-      .contact-grid {
+      .contact-grid,
+      .discovery-banner {
         grid-template-columns: 1fr;
       }
 
@@ -669,9 +714,9 @@
       <nav id="primary-nav" class="site-nav" aria-label="Primary navigation">
         <ul class="nav-list">
           <li><a href="#about">About</a></li>
-          <li><a href="#workshops">Free Workshops</a></li>
-          <li><a href="#private-lessons">Private Lessons</a></li>
-          <li><a href="#contact" class="nav-cta">Request a Quote</a></li>
+          <li><a href="#free-start">Free Calls &amp; Workshops</a></li>
+          <li><a href="#packages">Coaching Packages</a></li>
+          <li><a href="#contact" class="nav-cta">Book Free Call</a></li>
         </ul>
       </nav>
     </div>
@@ -686,20 +731,26 @@
           <p class="eyebrow">Mental Health &amp; Addiction Coaching</p>
           <h1>Compassionate guidance for lasting clarity, stability, and recovery.</h1>
           <p class="hero-lead">
-            Rebuild daily habits, strengthen emotional resilience, and move forward at a sustainable pace. Join a free community workshop or request a custom quote for private 1-on-1 coaching lessons.
+            Move forward with structure and real support. Start with a free 20-to-30-minute discovery call or a small community workshop, then explore outcome-focused 6-week, 8-week, and 90-day coaching packages tailored to your goals.
           </p>
           <div class="button-group">
-            <a href="#workshops" class="btn btn-primary">Explore Free Workshops</a>
-            <a href="#contact" class="btn btn-secondary">Request a Private Quote</a>
+            <button
+              type="button"
+              class="btn btn-primary select-service"
+              data-inquiry="Free Discovery Call (20-30 Mins)"
+              data-topic="Free 20-to-30-Minute Consultation Call">
+              Book a Free Discovery Call
+            </button>
+            <a href="#packages" class="btn btn-secondary">View Coaching Packages</a>
           </div>
         </div>
 
         <aside class="hero-card" aria-label="Coaching highlights">
           <h2>How We Can Work Together</h2>
           <ul class="check-list">
-            <li><strong>Free Group Workshops:</strong> Open, judgment-free sessions focused on practical coping, grounding, and trauma-informed skills.</li>
-            <li><strong>Private 1-on-1 Lessons:</strong> Tailored coaching plans built around your schedule, goals, and recovery stage.</li>
-            <li><strong>Custom Quotes:</strong> Individualized pricing based on the exact level of support you want.</li>
+            <li><strong>Free 20-to-30-Minute Calls:</strong> Talk through your goals, ask questions, and find the right plan with no obligation.</li>
+            <li><strong>Small Free Workshops:</strong> Welcoming online and local group sessions focused on stress, triggers, boundaries, and trauma support.</li>
+            <li><strong>Structured Coaching Packages:</strong> Dedicated 6-week, 8-week, and 90-day programs priced by custom quote instead of unpredictable hourly billing.</li>
           </ul>
           <p class="hero-card-contact">
             Direct Email:
@@ -717,56 +768,78 @@
           <h2>Support built on honesty, structure, and respect.</h2>
           <!-- EDIT: Personalize this paragraph with the coach's bio and experience -->
           <p class="section-intro">
-            Navigating mental health challenges or addiction recovery does not have to happen in isolation. Coaching provides steady accountability, real-world coping strategies, and a supportive space to work through daily obstacles without shame.
+            Navigating burnout, major life transitions, mental health challenges, or addiction recovery does not have to happen in isolation. Structured coaching provides steady accountability, real-world coping strategies, and a supportive space to work toward clear outcomes without shame.
           </p>
         </div>
 
         <div class="card-grid three-col">
           <article class="info-card">
-            <h3>Mental Health Coaching</h3>
+            <h3>Stress &amp; Burnout Recovery</h3>
             <p>
-              Develop practical routines for stress regulation, overwhelm, emotional boundaries, and sustainable self-care in everyday life.
+              Develop realistic routines for nervous-system regulation, overwhelm, emotional boundaries, and sustainable self-care in everyday life.
             </p>
           </article>
 
           <article class="info-card">
             <h3>Addiction Recovery Support</h3>
             <p>
-              Build actionable relapse-prevention habits, recognize triggers early, and establish supportive routines that protect your progress.
+              Build actionable relapse-prevention habits, recognize triggers early, and establish supportive rhythms that protect your long-term progress.
             </p>
           </article>
 
           <article class="info-card">
-            <h3>Step-by-Step Accountability</h3>
+            <h3>Life Transitions &amp; Clarity</h3>
             <p>
-              Turn long-term goals into realistic weekly milestones with clear check-ins, reflection prompts, and consistent encouragement.
+              Navigate personal change with structured weekly milestones, clear reflection prompts, and grounded accountability from start to finish.
             </p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- FREE WORKSHOPS SECTION -->
-    <section id="workshops" class="section section-green">
+    <!-- FREE DISCOVERY CALLS & WORKSHOPS SECTION -->
+    <section id="free-start" class="section section-green">
       <div class="container">
         <div class="section-header">
-          <p class="eyebrow">Community Access</p>
-          <h2>Free Workshops</h2>
+          <p class="eyebrow">Start Free, Zero Pressure</p>
+          <h2>Discovery Calls &amp; Community Workshops</h2>
           <p class="section-intro">
-            Everyone deserves access to supportive tools. These workshops are completely free to attend and welcome individuals at any stage of their mental health or recovery journey.
+            Building trust starts with open, accessible support. Begin with a free one-on-one consultation call or join a small online or local workshop at any stage of your journey.
           </p>
         </div>
 
+        <!-- FREE DISCOVERY CALL BANNER -->
+        <div class="discovery-banner">
+          <div>
+            <span class="badge">Free Consultation</span>
+            <h3>Free 20-to-30-Minute Discovery Call</h3>
+            <p>
+              Not sure which program fits best? Schedule a relaxed, confidential intro call to share what you are navigating, explore how structured coaching works, and receive a personalized package quote if you decide to move forward.
+            </p>
+          </div>
+          <div class="discovery-action">
+            <button
+              type="button"
+              class="btn btn-primary btn-full select-service"
+              data-inquiry="Free Discovery Call (20-30 Mins)"
+              data-topic="Free 20-to-30-Minute Consultation Call">
+              Request Your Free Call
+            </button>
+            <p class="discovery-note">Phone or video chat | 20 to 30 minutes | Free</p>
+          </div>
+        </div>
+
+        <!-- FOUR FREE WORKSHOPS -->
         <div class="card-grid two-col">
-          <!-- EDIT: Update workshop titles, lengths, or dates as needed -->
+          <!-- EDIT: Update workshop titles, formats (Online / Local), or schedules as needed -->
           <article class="workshop-card">
             <span class="badge">Free Workshop</span>
             <h3>Grounding &amp; Daily Stress Reset</h3>
             <p>
-              Learn simple nervous-system grounding techniques and daily check-in habits to manage anxiety and mental fatigue.
+              Learn simple nervous-system grounding techniques and daily check-in habits to ease anxiety, burnout, and mental fatigue.
             </p>
             <ul class="meta-list">
-              <li><strong>Format:</strong> Live Online Session (60 mins)</li>
+              <li><strong>Format:</strong> Small Online or Local Session (60 mins)</li>
               <li><strong>Cost:</strong> Free</li>
             </ul>
             <button
@@ -785,7 +858,7 @@
               Explore practical frameworks for recognizing emotional and environmental triggers and building an immediate response plan.
             </p>
             <ul class="meta-list">
-              <li><strong>Format:</strong> Live Online Session (60 mins)</li>
+              <li><strong>Format:</strong> Small Online or Local Session (60 mins)</li>
               <li><strong>Cost:</strong> Free</li>
             </ul>
             <button
@@ -804,7 +877,7 @@
               Create clear personal boundaries and realistic weekly structures that support long-term emotional wellness and recovery.
             </p>
             <ul class="meta-list">
-              <li><strong>Format:</strong> Live Online Session (60 mins)</li>
+              <li><strong>Format:</strong> Small Online or Local Session (60 mins)</li>
               <li><strong>Cost:</strong> Free</li>
             </ul>
             <button
@@ -823,7 +896,7 @@
               Learn how past trauma influences everyday stress responses and practice gentle, trauma-informed grounding tools to strengthen emotional safety and resilience.
             </p>
             <ul class="meta-list">
-              <li><strong>Format:</strong> Live Online Session (60 mins)</li>
+              <li><strong>Format:</strong> Small Online or Local Session (60 mins)</li>
               <li><strong>Cost:</strong> Free</li>
             </ul>
             <button
@@ -838,89 +911,95 @@
       </div>
     </section>
 
-    <!-- PRIVATE LESSONS & QUOTES SECTION -->
-    <section id="private-lessons" class="section section-beige">
+    <!-- STRUCTURED COACHING PACKAGES SECTION -->
+    <section id="packages" class="section section-beige">
       <div class="container">
         <div class="section-header">
-          <p class="eyebrow">Individualized 1-on-1 Support</p>
-          <h2>Private Coaching Lessons</h2>
+          <p class="eyebrow">Outcome-Focused Coaching</p>
+          <h2>Structured Coaching Packages</h2>
           <p class="section-intro">
-            Because every person's goals and schedule are different, private lessons are priced by custom quote. Choose the format that fits best and request a no-pressure estimate.
+            Real change takes consistency rather than scattered hourly sessions. Coaching is offered in structured 6-week, 8-week, and 90-day programs centered on clear personal outcomes, with custom quotes tailored to your needs.
           </p>
         </div>
 
         <div class="card-grid three-col">
-          <article class="lesson-card">
-            <span class="badge badge-beige">Custom Quote</span>
-            <h3>Single Strategy Lesson</h3>
+          <article class="package-card">
+            <span class="badge badge-beige">6-Week Program</span>
+            <h3>Stress Management &amp; Burnout Recovery</h3>
+            <p class="package-duration">6 Weeks | Custom Package Quote</p>
             <p>
-              A focused 1-on-1 session to work through a specific challenge, map out coping strategies, or build a short-term action plan.
+              A focused reset designed to help you interrupt chronic overwhelm, rebuild daily energy, and establish sustainable coping habits.
             </p>
             <ul class="check-list compact">
-              <li>60-minute private lesson</li>
-              <li>Personalized written summary</li>
-              <li>Flexible scheduling</li>
+              <li>6 structured weekly 1-on-1 sessions</li>
+              <li>Personalized stress and burnout action plan</li>
+              <li>Simple weekly grounding and boundary tools</li>
+              <li>Clear 6-week progress roadmap</li>
             </ul>
             <button
               type="button"
               class="btn btn-primary select-service"
-              data-inquiry="Private Lesson Quote"
-              data-topic="Single Strategy Lesson">
-              Request a Quote
+              data-inquiry="Structured Coaching Package Quote"
+              data-topic="6-Week Stress Management &amp; Burnout Recovery Package">
+              Request Package Quote
             </button>
           </article>
 
-          <article class="lesson-card featured">
-            <span class="badge">Most Flexible</span>
-            <h3>Weekly 1-on-1 Coaching</h3>
+          <article class="package-card featured">
+            <span class="badge">8-Week Program</span>
+            <h3>Life Transitions &amp; Emotional Resilience</h3>
+            <p class="package-duration">8 Weeks | Custom Package Quote</p>
             <p>
-              Consistent weekly lessons focused on mental health stability, addiction recovery habits, and ongoing personal accountability.
+              Guided support through major personal, career, or family changes so you can regain footing, clarity, and steady daily structure.
             </p>
             <ul class="check-list compact">
-              <li>Weekly private sessions</li>
-              <li>Custom goal &amp; habit tracking</li>
+              <li>8 structured weekly 1-on-1 sessions</li>
+              <li>Tailored transition and routine blueprint</li>
               <li>Between-session reflection prompts</li>
+              <li>Ongoing milestone and accountability reviews</li>
             </ul>
             <button
               type="button"
               class="btn btn-primary select-service"
-              data-inquiry="Private Lesson Quote"
-              data-topic="Weekly 1-on-1 Coaching">
-              Request a Quote
+              data-inquiry="Structured Coaching Package Quote"
+              data-topic="8-Week Life Transitions &amp; Emotional Resilience Package">
+              Request Package Quote
             </button>
           </article>
 
-          <article class="lesson-card">
-            <span class="badge badge-beige">Custom Quote</span>
-            <h3>Family &amp; Support Plan</h3>
+          <article class="package-card">
+            <span class="badge badge-beige">90-Day Program</span>
+            <h3>Addiction Recovery &amp; Stability Foundation</h3>
+            <p class="package-duration">90 Days | Custom Package Quote</p>
             <p>
-              Guided private sessions tailored for individuals and loved ones learning healthier communication and supportive boundaries together.
+              Comprehensive 90-day coaching centered on long-term addiction recovery habits, trigger management, and emotional stability.
             </p>
             <ul class="check-list compact">
-              <li>Customized session schedule</li>
-              <li>Communication &amp; boundary tools</li>
-              <li>Tailored pricing based on needs</li>
+              <li>12 structured weekly 1-on-1 sessions</li>
+              <li>Custom trigger and relapse-prevention plan</li>
+              <li>Healthy communication and boundary strategies</li>
+              <li>90-day maintenance plan for continued growth</li>
             </ul>
             <button
               type="button"
               class="btn btn-primary select-service"
-              data-inquiry="Private Lesson Quote"
-              data-topic="Family &amp; Support Plan">
-              Request a Quote
+              data-inquiry="Structured Coaching Package Quote"
+              data-topic="90-Day Addiction Recovery &amp; Stability Package">
+              Request Package Quote
             </button>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- CONTACT & QUOTE REQUEST SECTION -->
+    <!-- CONTACT, DISCOVERY CALL & QUOTE REQUEST SECTION -->
     <section id="contact" class="section section-beige-deep">
       <div class="container contact-grid">
         <div class="contact-info">
           <p class="eyebrow">Get In Touch</p>
-          <h2>Register for a Workshop or Request a Private Quote</h2>
+          <h2>Book a Free Discovery Call, Join a Workshop, or Request a Quote</h2>
           <p>
-            Use the form to prepare an inquiry email or reach out directly at any time. Share whether you are interested in an upcoming free workshop or would like a quote for private lessons.
+            Use the form to prepare an inquiry email or reach out directly at any time. Let me know if you want to schedule a free 20-to-30-minute consultation call, reserve a workshop spot, or request a quote for a 6-week, 8-week, or 90-day coaching package.
           </p>
 
           <div class="contact-box">
@@ -956,21 +1035,21 @@
           <div class="form-group">
             <label for="inquiry-type">How Can I Help? <span aria-hidden="true">*</span></label>
             <select id="inquiry-type" name="inquiry-type" required>
-              <option value="Private Lesson Quote">Request a Quote for Private Lessons</option>
-              <option value="Free Workshop Registration">Sign Up for a Free Workshop</option>
-              <option value="Both Workshops and Private Lessons">Both Free Workshops &amp; Private Lessons</option>
+              <option value="Free Discovery Call (20-30 Mins)">Book a Free 20-to-30-Minute Discovery Call</option>
+              <option value="Structured Coaching Package Quote">Request a Quote for a 6-Week, 8-Week, or 90-Day Package</option>
+              <option value="Free Workshop Registration">Sign Up for a Free Online or Local Workshop</option>
               <option value="General Question">General Question</option>
             </select>
           </div>
 
           <div class="form-group">
-            <label for="topic">Workshop or Lesson Focus</label>
-            <input type="text" id="topic" name="topic" placeholder="e.g., Weekly 1-on-1 Coaching or Trauma Workshop">
+            <label for="topic">Program, Workshop, or Focus</label>
+            <input type="text" id="topic" name="topic" placeholder="e.g., 6-Week Burnout Package, Trauma Workshop, or Free Call">
           </div>
 
           <div class="form-group">
             <label for="message">Message &amp; Goals <span aria-hidden="true">*</span></label>
-            <textarea id="message" name="message" rows="5" required placeholder="Share what you are looking for, preferred days or times, or any questions."></textarea>
+            <textarea id="message" name="message" rows="5" required placeholder="Share what you are hoping to work on, preferred days or times for a call, or any questions."></textarea>
           </div>
 
           <button type="submit" class="btn btn-primary btn-full">Prepare Email Inquiry</button>
@@ -986,7 +1065,7 @@
     <div class="container">
       <!-- EDIT: Match brand name with header -->
       <p class="footer-title">Grounded Path Coaching</p>
-      <p>Mental Health &amp; Addiction Coaching | Free Workshops &amp; Private Lessons</p>
+      <p>Mental Health &amp; Addiction Coaching | Free Discovery Calls, Workshops &amp; Structured Packages</p>
       <p>
         Contact: <a href="mailto:mentalhealthisunderrated@gmail.com">mentalhealthisunderrated@gmail.com</a>
       </p>
@@ -1030,7 +1109,7 @@
         }
       }
 
-      // Pre-fill contact form when clicking Workshop or Private Lesson buttons
+      // Pre-fill contact form when clicking Call, Workshop, or Package buttons
       var serviceButtons = document.querySelectorAll(".select-service");
       var inquiryTypeField = document.getElementById("inquiry-type");
       var topicField = document.getElementById("topic");
@@ -1106,7 +1185,7 @@
             "Name: " + fullName,
             "Reply Email: " + visitorEmail,
             "Inquiry Type: " + inquiryType,
-            "Focus / Workshop: " + (topic || "Not specified"),
+            "Focus / Program: " + (topic || "Not specified"),
             "",
             "Message:",
             message
