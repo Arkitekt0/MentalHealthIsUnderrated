@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Mental health and addiction recovery coaching offering free 20-to-30-minute discovery calls, small online and local workshops, and structured 6-week, 8-week, and 90-day coaching packages.">
+  <meta name="description" content="Mental health and addiction recovery coaching with Vanessa Avila, offering free 20-to-30-minute discovery calls, small online and local workshops, and structured 6-week, 8-week, and 90-day coaching packages.">
   <!-- EDIT: Update the page title with the coach's business or personal name -->
   <title>Grounded Path Coaching | Mental Health &amp; Addiction Support</title>
 
@@ -168,13 +168,13 @@
       list-style: none;
       margin: 0;
       padding: 0;
-      gap: 1.4rem;
+      gap: 1.25rem;
     }
 
     .nav-list a {
       text-decoration: none;
       font-weight: 500;
-      font-size: 0.94rem;
+      font-size: 0.92rem;
       color: var(--text-main);
     }
 
@@ -186,7 +186,7 @@
     .nav-list a.nav-cta {
       background-color: var(--green-dark);
       color: var(--white);
-      padding: 0.55rem 1.15rem;
+      padding: 0.55rem 1.1rem;
       border-radius: var(--radius-sm);
     }
 
@@ -355,7 +355,7 @@
     }
 
     /* =========================================================
-       Content Sections, Discovery Banner & Cards
+       Content Sections, Credentials, Discovery Banner & Cards
        ========================================================= */
     .section {
       padding: 4.25rem 0;
@@ -383,6 +383,137 @@
 
     .section-intro {
       font-size: 1.02rem;
+    }
+
+    .credentials-card {
+      background-color: var(--beige-surface);
+      border: 1px solid var(--beige-border);
+      border-radius: var(--radius-md);
+      padding: 2rem;
+      box-shadow: var(--shadow-soft);
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .cert-image-btn {
+      display: block;
+      width: 100%;
+      padding: 0.65rem;
+      background-color: var(--white);
+      border: 2px solid var(--beige-border);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      text-align: center;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .cert-image-btn:hover,
+    .cert-image-btn:focus {
+      border-color: var(--green-mid);
+      transform: translateY(-2px);
+    }
+
+    .cert-image {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 4px;
+    }
+
+    .cert-zoom-hint {
+      display: inline-block;
+      margin-top: 0.6rem;
+      font-family: var(--font-body);
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--green-dark);
+    }
+
+    .cert-details-list {
+      list-style: none;
+      padding: 0;
+      margin: 1rem 0 1.25rem 0;
+      border-top: 1px solid var(--beige-border);
+    }
+
+    .cert-details-list li {
+      padding: 0.6rem 0;
+      border-bottom: 1px solid var(--beige-border);
+      font-size: 0.94rem;
+      color: var(--text-main);
+    }
+
+    .cert-details-list strong {
+      color: var(--green-darker);
+    }
+
+    .cert-modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      background-color: rgba(40, 53, 41, 0.86);
+      padding: 1.5rem;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .cert-modal.open {
+      display: flex;
+    }
+
+    .cert-modal-content {
+      position: relative;
+      max-width: 920px;
+      width: 100%;
+      background-color: var(--beige-surface);
+      padding: 1rem;
+      border-radius: var(--radius-md);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+
+    .cert-modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 0.75rem;
+      gap: 1rem;
+    }
+
+    .cert-modal-title {
+      font-family: var(--font-heading);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--green-darker);
+      margin: 0;
+    }
+
+    .cert-modal-close {
+      background-color: var(--green-dark);
+      color: var(--white);
+      border: none;
+      border-radius: var(--radius-sm);
+      padding: 0.45rem 0.9rem;
+      font-family: var(--font-body);
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .cert-modal-close:hover,
+    .cert-modal-close:focus {
+      background-color: var(--green-darker);
+    }
+
+    .cert-modal-img {
+      display: block;
+      width: 100%;
+      max-height: 80vh;
+      object-fit: contain;
+      border-radius: 4px;
+      background-color: var(--white);
     }
 
     .discovery-banner {
@@ -637,7 +768,8 @@
       .two-col,
       .three-col,
       .contact-grid,
-      .discovery-banner {
+      .discovery-banner,
+      .credentials-card {
         grid-template-columns: 1fr;
       }
 
@@ -655,7 +787,7 @@
       }
     }
 
-    @media (max-width: 720px) {
+    @media (max-width: 780px) {
       .nav-toggle {
         display: inline-block;
       }
@@ -693,7 +825,7 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <!-- EDIT: Replace with the coach's name or practice name -->
+      <!-- EDIT: Replace with the coach's preferred practice name -->
       <a href="#top" class="brand">
         <span class="brand-mark" aria-hidden="true"></span>
         <span>Grounded Path Coaching</span>
@@ -714,8 +846,9 @@
       <nav id="primary-nav" class="site-nav" aria-label="Primary navigation">
         <ul class="nav-list">
           <li><a href="#about">About</a></li>
+          <li><a href="#credentials">Credentials</a></li>
           <li><a href="#free-start">Free Calls &amp; Workshops</a></li>
-          <li><a href="#packages">Coaching Packages</a></li>
+          <li><a href="#packages">Packages</a></li>
           <li><a href="#contact" class="nav-cta">Book Free Call</a></li>
         </ul>
       </nav>
@@ -764,11 +897,11 @@
     <section id="about" class="section section-beige">
       <div class="container">
         <div class="section-header">
-          <p class="eyebrow">A Grounded Approach</p>
+          <p class="eyebrow">Meet Your Coach</p>
           <h2>Support built on honesty, structure, and respect.</h2>
-          <!-- EDIT: Personalize this paragraph with the coach's bio and experience -->
+          <!-- EDIT: Personalize this paragraph with more of Vanessa Avila's story -->
           <p class="section-intro">
-            Navigating burnout, major life transitions, mental health challenges, or addiction recovery does not have to happen in isolation. Structured coaching provides steady accountability, real-world coping strategies, and a supportive space to work toward clear outcomes without shame.
+            Led by Vanessa Avila, this coaching practice is built on the belief that navigating burnout, major life transitions, mental health challenges, or addiction recovery should not happen in isolation. Structured coaching provides steady accountability, real-world coping strategies, and a supportive space to work toward clear outcomes without shame.
           </p>
         </div>
 
@@ -793,6 +926,59 @@
               Navigate personal change with structured weekly milestones, clear reflection prompts, and grounded accountability from start to finish.
             </p>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CREDENTIALS & CONTINUING EDUCATION SECTION -->
+    <section id="credentials" class="section section-beige-deep">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Training &amp; Continuing Education</p>
+          <h2>Verified Coaching Education</h2>
+          <p class="section-intro">
+            Ongoing training ensures every workshop and coaching package stays grounded in compassionate, evidence-informed recovery and mental health practices.
+          </p>
+        </div>
+
+        <div class="credentials-card">
+          <div>
+            <!-- Certificate loaded from the images folder -->
+            <button
+              type="button"
+              class="cert-image-btn"
+              id="open-cert-modal"
+              aria-label="Enlarge AACC Certificate of Completion for Vanessa Avila">
+              <img
+                src="images/2562.jpg"
+                alt="American Association of Christian Counselors Certificate of Completion awarded to Vanessa Avila for AMHRC 101: Foundations of Celebrate Recovery and Mental Health Coaching on December 20, 2026"
+                class="cert-image">
+              <span class="cert-zoom-hint">Click certificate to view full size</span>
+            </button>
+          </div>
+
+          <div>
+            <span class="badge">Certificate of Completion</span>
+            <h3>Foundations of Celebrate Recovery &amp; Mental Health Coaching</h3>
+            <p>
+              Vanessa Avila completed the American Association of Christian Counselors (AACC) On-Demand Continuing Education Program in Celebrate Recovery and Mental Health Coaching.
+            </p>
+
+            <ul class="cert-details-list">
+              <li><strong>Coach:</strong> Vanessa Avila</li>
+              <li><strong>Course:</strong> AMHRC 101: Foundations of Celebrate Recovery and Mental Health Coaching</li>
+              <li><strong>Issuing Organization:</strong> American Association of Christian Counselors (AACC)</li>
+              <li><strong>Approval &amp; Credits:</strong> IBCC Approved (14.0 Continuing Education Credits)</li>
+              <li><strong>Completed:</strong> December 20, 2026</li>
+            </ul>
+
+            <button
+              type="button"
+              class="btn btn-outline btn-small"
+              id="open-cert-modal-btn">
+              Inspect Full Certificate
+            </button>
+          </div>
         </div>
       </div>
     </section>
@@ -999,7 +1185,7 @@
           <p class="eyebrow">Get In Touch</p>
           <h2>Book a Free Discovery Call, Join a Workshop, or Request a Quote</h2>
           <p>
-            Use the form to prepare an inquiry email or reach out directly at any time. Let me know if you want to schedule a free 20-to-30-minute consultation call, reserve a workshop spot, or request a quote for a 6-week, 8-week, or 90-day coaching package.
+            Use the form to prepare an inquiry email or reach out directly at any time. Let Vanessa know if you want to schedule a free 20-to-30-minute consultation call, reserve a workshop spot, or request a quote for a 6-week, 8-week, or 90-day coaching package.
           </p>
 
           <div class="contact-box">
@@ -1061,10 +1247,24 @@
 
   </main>
 
+  <!-- CERTIFICATE LIGHTBOX MODAL -->
+  <div id="cert-modal" class="cert-modal" role="dialog" aria-modal="true" aria-labelledby="cert-modal-title" hidden>
+    <div class="cert-modal-content">
+      <div class="cert-modal-header">
+        <p id="cert-modal-title" class="cert-modal-title">AACC Certificate of Completion | Vanessa Avila</p>
+        <button type="button" class="cert-modal-close" id="close-cert-modal">Close</button>
+      </div>
+      <img
+        src="images/2562.jpg"
+        alt="Full-size AACC Certificate of Completion awarded to Vanessa Avila for AMHRC 101: Foundations of Celebrate Recovery and Mental Health Coaching on December 20, 2026"
+        class="cert-modal-img">
+    </div>
+  </div>
+
   <footer class="site-footer">
     <div class="container">
       <!-- EDIT: Match brand name with header -->
-      <p class="footer-title">Grounded Path Coaching</p>
+      <p class="footer-title">Grounded Path Coaching | Vanessa Avila</p>
       <p>Mental Health &amp; Addiction Coaching | Free Discovery Calls, Workshops &amp; Structured Packages</p>
       <p>
         Contact: <a href="mailto:mentalhealthisunderrated@gmail.com">mentalhealthisunderrated@gmail.com</a>
@@ -1108,6 +1308,51 @@
           });
         }
       }
+
+      // Certificate lightbox modal controls
+      var certModal = document.getElementById("cert-modal");
+      var openCertThumb = document.getElementById("open-cert-modal");
+      var openCertBtn = document.getElementById("open-cert-modal-btn");
+      var closeCertBtn = document.getElementById("close-cert-modal");
+
+      function openModal() {
+        if (certModal) {
+          certModal.hidden = false;
+          certModal.classList.add("open");
+          if (closeCertBtn) {
+            closeCertBtn.focus();
+          }
+        }
+      }
+
+      function closeModal() {
+        if (certModal) {
+          certModal.classList.remove("open");
+          certModal.hidden = true;
+        }
+      }
+
+      if (openCertThumb) {
+        openCertThumb.addEventListener("click", openModal);
+      }
+      if (openCertBtn) {
+        openCertBtn.addEventListener("click", openModal);
+      }
+      if (closeCertBtn) {
+        closeCertBtn.addEventListener("click", closeModal);
+      }
+      if (certModal) {
+        certModal.addEventListener("click", function (event) {
+          if (event.target === certModal) {
+            closeModal();
+          }
+        });
+      }
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" && certModal && certModal.classList.contains("open")) {
+          closeModal();
+        }
+      });
 
       // Pre-fill contact form when clicking Call, Workshop, or Package buttons
       var serviceButtons = document.querySelectorAll(".select-service");
